@@ -31,6 +31,11 @@ section{position:relative}.intro{padding:145px 8.5% 130px;display:grid;grid-temp
 .location-facts strong,.contour-stat strong{display:block;font:32px var(--serif);margin-bottom:8px}.location-facts span,.contour-stat span{font-size:9px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .site-study{max-width:1320px;margin:0 auto}.site-study-heading{display:grid;grid-template-columns:1fr .8fr;gap:12%;align-items:end;margin-bottom:45px}.site-study-heading p{font-size:13px;line-height:1.9;color:var(--muted);max-width:470px}
 .site-photo-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.site-photo{margin:0}.site-photo figcaption{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:13px 0 24px}
+.plot-drone-image{display:block;width:100%;height:410px;object-fit:cover;object-position:center}
+.parcel-diagram{height:auto;min-height:0;background:transparent;display:block}
+.parcel-diagram img{display:block;width:100%;height:auto;object-fit:contain}
+.contour-visual{background:transparent}
+.contour-visual img{display:block;width:100%;height:auto;object-fit:contain}
 .drone-placeholder{height:410px;background:linear-gradient(135deg,#d9d4c7,#b8b39f);display:flex;flex-direction:column;justify-content:end;padding:34px;color:#3d4036}.drone-placeholder span{font:30px var(--serif)}.drone-placeholder p{font-size:11px;line-height:1.7;max-width:360px}
 .parcel-diagram{height:410px;background:#eeeae1;display:grid;place-items:center}.parcel-diagram svg{width:100%;height:100%}
 .topography-block{display:grid;grid-template-columns:.85fr 1.15fr;gap:8%;align-items:center;padding:80px 0 45px;border-top:1px solid var(--line)}
@@ -78,24 +83,11 @@ section{position:relative}.intro{padding:145px 8.5% 130px;display:grid;grid-temp
     </div>
     <div class="site-photo-grid">
       <figure class="site-photo site-photo-main">
-        <div class="drone-placeholder"><span>Plot 26 · Drone photograph</span><p>The original user-marked aerial photograph is part of the site-analysis evidence and will be placed here in the next asset restoration pass.</p></div>
+        <img class="plot-drone-image" src="assets/final1.jpg" alt="Original drone photograph of Plot 26 in Tala, with the parcel boundary marked in red" loading="lazy">
         <figcaption>01 / Existing site condition · user-supplied drone photograph</figcaption>
       </figure>
       <figure class="site-photo">
-        <div class="parcel-diagram">
-          <svg viewBox="0 0 600 440" role="img" aria-label="Diagrammatic cadastral outline of Plot 26 with neighbouring parcels">
-            <rect width="600" height="440" fill="#eeeae1"/>
-            <g fill="#e1ddd2" stroke="#bdb8ac" stroke-width="2">
-              <path d="M0 0H190L202 75 165 120 0 132Z"/><path d="M200 0H390L375 68 420 125 235 135 202 75Z"/><path d="M400 0H600V125L510 142 420 125 375 68Z"/>
-              <path d="M0 145L165 130 210 210 170 300 0 325Z"/><path d="M440 150L600 135V320L490 300 450 240Z"/>
-              <path d="M0 340L165 310 235 365 215 440H0Z"/><path d="M250 360L350 330 430 350 470 440H225Z"/><path d="M485 315L600 330V440H480Z"/>
-            </g>
-            <g fill="none" stroke="#faf9f5" stroke-width="19"><path d="M0 135L190 130 245 150 420 140 600 125"/><path d="M180 440L220 360 270 320 420 300 600 315"/></g>
-            <path d="M205 102L250 84 310 88 365 75 420 105 455 150 440 205 445 265 395 278 380 320 330 350 280 330 230 340 190 300 170 245 180 190 165 145Z" fill="#cbd0bd" fill-opacity=".72" stroke="#7b8068" stroke-width="5"/>
-            <text x="310" y="220" text-anchor="middle" fill="#35372f" font-family="Arial" font-size="24" letter-spacing="3">PLOT 26</text>
-            <text x="310" y="250" text-anchor="middle" fill="#5f6255" font-family="Arial" font-size="14">SHEET 45 · PLAN 43</text>
-          </svg>
-        </div>
+        <div class="parcel-diagram"><img src="assets/Plot26_Cadastral_Plan.png" alt="Original DLS cadastral parcel geometry for Plot 26, Sheet 45, Plan 43" loading="lazy"></div>
         <figcaption>02 / Cadastral context · Parcel 26, Sheet 45, Plan 43</figcaption>
       </figure>
     </div>
@@ -106,23 +98,7 @@ section{position:relative}.intro{padding:145px 8.5% 130px;display:grid;grid-temp
         <p>The supplied DLS GIS export identifies contour features at 210 m, 215 m, 220 m and 225 m intersecting the parcel. This indicates an undulating hillside, supporting a terraced, landscape-led design approach.</p>
         <p class="technical-note">Important: these values come from the historic “Contour Lines 1993” layer. They are preliminary reference levels, not a current construction survey. Exact gradients, drainage routes and building platforms require a new topographical survey.</p>
       </div>
-      <div class="contour-visual">
-        <svg viewBox="0 0 720 510" role="img" aria-label="Diagrammatic interpretation of historic contour lines intersecting Plot 26">
-          <rect width="720" height="510" fill="#eeebe2"/>
-          <g fill="none" stroke="#b9b8aa" stroke-width="2">
-            <path d="M-20 100C100 10 220 70 320 20S560 0 740 80"/><path d="M-30 155C100 65 215 120 325 75S570 50 750 135"/>
-            <path d="M-20 225C100 140 200 185 300 145S565 125 745 205"/><path d="M-20 295C95 205 205 245 310 215S560 200 750 275"/>
-            <path d="M-20 365C90 285 190 325 290 290S565 270 745 350"/><path d="M-20 435C100 360 210 400 320 365S570 345 745 420"/>
-            <path d="M75 -10C150 90 125 170 205 235S280 380 220 520"/><path d="M180 -10C250 80 220 165 300 230S365 390 315 520"/>
-            <path d="M510 -10C430 90 470 165 405 245S380 390 440 520"/><path d="M630 -10C540 90 585 170 520 250S500 390 555 520"/>
-          </g>
-          <path d="M235 95L295 70 380 83 455 65 520 110 555 175 535 255 545 320 475 345 445 400 365 430 300 400 245 410 190 355 175 280 190 205 170 145Z" fill="#d5d6c7" fill-opacity=".75" stroke="#777c65" stroke-width="5"/>
-          <g font-family="Arial" font-size="18" fill="#626655">
-            <text x="240" y="260">210 m</text><text x="320" y="320">215 m</text><text x="430" y="245">220 m</text><text x="485" y="165">225 m</text>
-          </g>
-          <text x="360" y="475" text-anchor="middle" fill="#626655" font-family="Arial" font-size="12" letter-spacing="2">DIAGRAMMATIC REDRAW · NOT A SURVEY PLAN</text>
-        </svg>
-      </div>
+      <div class="contour-visual"><img src="assets/Plot26_Contour_Map.png" alt="Original DLS 1993 contour lines within Plot 26, showing elevations from 210 to 225 metres" loading="lazy"></div>
     </div>
     <div class="contour-data">
       <div class="contour-stat"><strong>13,713 m²</strong><span>Agreed working project area</span></div>
