@@ -19,6 +19,29 @@ section{position:relative}.intro{padding:145px 8.5% 130px;display:grid;grid-temp
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.reveal.delay{transition-delay:.16s}
 @media(max-width:850px){.topbar{height:72px}.nav{display:none;position:absolute;top:72px;left:0;width:100%;padding:24px 6%;background:var(--deep);flex-direction:column;align-items:flex-start;gap:22px}.nav.open{display:flex}.menu{display:block}.intro,.community-grid,.architecture-grid,.location{grid-template-columns:1fr;gap:35px}.intro{padding:95px 7% 85px}.intro-photo{height:390px}.metrics{padding:45px 4%}.section-head{padding:85px 7% 35px;display:block}.section-head p{margin-top:20px}.res-grid{padding:0 4%;grid-template-columns:1fr}.res-card:first-child{height:430px}.res-card:nth-child(2){height:360px;margin-top:0}.wellness-layout{padding:0 7%;grid-template-columns:1fr;gap:30px}.wellness-visual{position:relative;top:auto;height:400px}.wellness-item{padding:24px 0}.community{padding:85px 7%}.community-image{height:400px}.architecture-grid{padding:0 7%}.architecture-image{height:390px}.principles{grid-template-columns:1fr}.location{padding:90px 7%}.location-image{height:370px}.enquire-section{padding:80px 7%}.enquire-inner{grid-template-columns:1fr;gap:45px}.form-row{gap:15px}footer{gap:20px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.hero-img,.res-card img{transition:none}}
+
+.location-detail{background:var(--ivory);padding:100px 5.2% 0}
+.location-lead{display:grid;grid-template-columns:.85fr 1.15fr;gap:8%;align-items:center;max-width:1320px;margin:0 auto 80px}
+.location-copy h2,.site-study-heading h2,.location-map h2{font:clamp(48px,6vw,82px)/.98 var(--serif);margin:18px 0 24px}
+.location-copy p{font-size:13px;line-height:1.9;color:var(--muted);max-width:480px}
+.location-copy .location-deck{font-size:17px;line-height:1.65;color:var(--deep)}
+.location-image img{width:100%;height:500px;object-fit:cover}
+.location-facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:1320px;margin:0 auto 115px;padding:28px 0}
+.location-facts>div{padding:10px 24px;border-right:1px solid var(--line)}.location-facts>div:first-child{padding-left:0}.location-facts>div:last-child{border:0}
+.location-facts strong,.contour-stat strong{display:block;font:32px var(--serif);margin-bottom:8px}.location-facts span,.contour-stat span{font-size:9px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.site-study{max-width:1320px;margin:0 auto}.site-study-heading{display:grid;grid-template-columns:1fr .8fr;gap:12%;align-items:end;margin-bottom:45px}.site-study-heading p{font-size:13px;line-height:1.9;color:var(--muted);max-width:470px}
+.site-photo-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.site-photo{margin:0}.site-photo figcaption{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:13px 0 24px}
+.drone-placeholder{height:410px;background:linear-gradient(135deg,#d9d4c7,#b8b39f);display:flex;flex-direction:column;justify-content:end;padding:34px;color:#3d4036}.drone-placeholder span{font:30px var(--serif)}.drone-placeholder p{font-size:11px;line-height:1.7;max-width:360px}
+.parcel-diagram{height:410px;background:#eeeae1;display:grid;place-items:center}.parcel-diagram svg{width:100%;height:100%}
+.topography-block{display:grid;grid-template-columns:.85fr 1.15fr;gap:8%;align-items:center;padding:80px 0 45px;border-top:1px solid var(--line)}
+.topography-copy h3{font:clamp(36px,4vw,54px)/1.05 var(--serif);margin:15px 0 20px}.topography-copy p{font-size:13px;line-height:1.9;color:var(--muted)}.topography-copy .technical-note{font-size:10px;padding:16px;border-left:2px solid var(--olive);background:#eae6dc}
+.contour-visual{background:#eeebe2}.contour-visual svg{display:block;width:100%;height:auto}
+.contour-data{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:28px 0 60px;border-bottom:1px solid var(--line)}
+.site-implications{padding:65px 0 55px}.site-implications h3{font:36px var(--serif);margin:0 0 28px}.implication-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.implication-grid b{font-size:10px;letter-spacing:.12em;text-transform:uppercase}.implication-grid p{font-size:11px;line-height:1.8;color:var(--muted)}
+.site-source-notes{padding:20px 0 65px;border-top:1px solid var(--line)}.site-source-notes p{font-size:9px;line-height:1.7;color:var(--muted)}.site-source-notes a{text-decoration:underline;color:var(--deep)}
+.location-map{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:center;background:#e8e3d8;margin:0 -5.8%;padding:80px 8.5%}.location-map p{font-size:12px;line-height:1.8;color:var(--muted);max-width:390px}.location-map iframe{width:100%;height:430px;border:0;filter:grayscale(.45) sepia(.12)}
+@media(max-width:800px){.location-detail{padding:70px 6% 0}.location-lead,.site-study-heading,.topography-block,.location-map{grid-template-columns:1fr;gap:35px}.location-image img{height:330px}.location-facts,.contour-data{grid-template-columns:repeat(2,1fr);gap:18px}.location-facts>div:nth-child(2){border:0}.site-photo-grid{grid-template-columns:1fr}.drone-placeholder,.parcel-diagram{height:300px}.implication-grid{grid-template-columns:repeat(2,1fr)}.location-map{margin:0 -6.8%;padding:60px 7%}.location-map iframe{height:320px}}
+
 </style>
 </head>
 <body>
@@ -31,7 +54,102 @@ section{position:relative}.intro{padding:145px 8.5% 130px;display:grid;grid-temp
 <section class="wellness" id="wellness"><div class="section-head"><div class="reveal"><div class="eyebrow">03 / Everyday wellbeing</div><h2>Wellness is a way<br>of life.</h2></div><p class="reveal delay">Spaces and experiences that encourage movement, restoration and meaningful everyday rituals.</p></div><div class="wellness-layout"><div class="wellness-visual reveal"><img src="assets/community-wellness-hub.webp" alt="ARTHÉA wellness studio with reformer equipment and garden views"></div><div class="wellness-copy"><article class="wellness-item reveal"><div class="num">01 — MOVE</div><h3>Fitness & movement</h3><p>A dedicated gym and reformer and yoga studio support strength, flexibility and mindful movement.</p></article><article class="wellness-item reveal"><div class="num">02 — RESTORE</div><h3>Water & recovery</h3><p>An accessible swimming pool, cold plunge and sauna concept create space to pause, recover and reset.</p></article><article class="wellness-item reveal"><div class="num">03 — CONNECT</div><h3>Outdoor activity</h3><p>Landscaped walking routes and a pickleball court bring movement and social connection into the everyday.</p></article></div></div></section>
 <section class="community" id="community"><div class="community-grid"><div class="community-image reveal"><img src="assets/community-garden.webp" alt="ARTHÉA Mediterranean garden with native planting and stone paths"></div><div class="community-text reveal delay"><div class="eyebrow">04 / A sense of belonging</div><h2>Life happens<br>together.</h2><p>Beyond the private home, ARTHÉA is conceived around the shared moments that make a place feel like a community — a coffee after a morning swim, a walk through the gardens, or an evening spent with neighbours.</p><div class="community-tags"><span>Community café</span><span>Shared gardens</span><span>Social spaces</span><span>Walking paths</span></div></div></div></section>
 <section class="architecture"><div class="section-head"><div class="reveal"><div class="eyebrow">05 / Thoughtful by design</div><h2>Rooted in place.<br>Made for wellbeing.</h2></div><p class="reveal delay">A warm architectural language inspired by the textures, light and landscape of the Mediterranean.</p></div><div class="architecture-grid"><div class="architecture-copy reveal"><h2>Natural materials.<br>Lasting comfort.</h2><p>Light-toned stone, warm timber, shaded terraces and generous glazing define the visual direction. The healthy-home concept considers accessibility, indoor comfort, water quality and energy-conscious living.</p><div class="principles"><div>Natural materials</div><div>Healthy-home thinking</div><div>Landscape-led design</div></div></div><div class="architecture-image reveal delay"><img src="assets/bungalow-plan.webp" alt="Selected L-shaped courtyard residence concept plan"></div></div></section>
-<section class="location" id="location"><div class="reveal"><div class="eyebrow">06 / The setting</div><h2>Discover the quiet<br>side of Paphos.</h2><p>Located in Tala, above the Paphos coastline, ARTHÉA is envisioned as a calm residential setting connected to the village, the wider district and the Mediterranean landscape.</p><a class="text-link" href="#enquire">Explore the location <span>↗</span></a></div><div class="location-image reveal delay"><img src="assets/community-garden.webp" alt="Mediterranean garden landscape at ARTHÉA"></div></section>
+<section class="location-detail" id="location">
+  <div class="location-lead">
+    <div class="location-copy reveal">
+      <div class="eyebrow">06 / The setting · Tala, Paphos</div>
+      <h2>A village above<br>the coastline.</h2>
+      <p class="location-deck">Set on the hillside north of Paphos, Tala brings together a traditional Cypriot village atmosphere, elevated views and a quieter pace of everyday life.</p>
+      <p>The community of Tala describes the village as approximately 8 km from Paphos and around 280 m above sea level. Its setting looks across the Paphos landscape, with the coast and surrounding hills forming part of its wider character.</p>
+      <a class="text-link" href="https://tala.org.cy/en/ksenagisi/genika/" target="_blank" rel="noopener">Discover Tala through its community website <span>↗</span></a>
+    </div>
+    <div class="location-image reveal delay"><img src="assets/community-garden.webp" alt="Mediterranean garden landscape expressing the natural setting of ARTHÉA"></div>
+  </div>
+  <div class="location-facts">
+    <div><strong>≈ 280 m</strong><span>Village average altitude</span></div>
+    <div><strong>≈ 8 km</strong><span>From Paphos, as stated by Tala Community</span></div>
+    <div><strong>≈ 2 km</strong><span>To Agios Neophytos Monastery, northeast of Tala</span></div>
+    <div><strong>Hillside</strong><span>Sea and mountain outlooks</span></div>
+  </div>
+  <div class="site-study">
+    <div class="site-study-heading">
+      <div><div class="eyebrow">The land · Plot 26</div><h2>A landscape to<br>work with, not against.</h2></div>
+      <p>ARTHÉA is planned around the character of its actual site. The concept responds to the plot's uneven terrain, existing vegetation, neighbouring homes and potential views — rather than treating the land as a flat development platform.</p>
+    </div>
+    <div class="site-photo-grid">
+      <figure class="site-photo site-photo-main">
+        <div class="drone-placeholder"><span>Plot 26 · Drone photograph</span><p>The original user-marked aerial photograph is part of the site-analysis evidence and will be placed here in the next asset restoration pass.</p></div>
+        <figcaption>01 / Existing site condition · user-supplied drone photograph</figcaption>
+      </figure>
+      <figure class="site-photo">
+        <div class="parcel-diagram">
+          <svg viewBox="0 0 600 440" role="img" aria-label="Diagrammatic cadastral outline of Plot 26 with neighbouring parcels">
+            <rect width="600" height="440" fill="#eeeae1"/>
+            <g fill="#e1ddd2" stroke="#bdb8ac" stroke-width="2">
+              <path d="M0 0H190L202 75 165 120 0 132Z"/><path d="M200 0H390L375 68 420 125 235 135 202 75Z"/><path d="M400 0H600V125L510 142 420 125 375 68Z"/>
+              <path d="M0 145L165 130 210 210 170 300 0 325Z"/><path d="M440 150L600 135V320L490 300 450 240Z"/>
+              <path d="M0 340L165 310 235 365 215 440H0Z"/><path d="M250 360L350 330 430 350 470 440H225Z"/><path d="M485 315L600 330V440H480Z"/>
+            </g>
+            <g fill="none" stroke="#faf9f5" stroke-width="19"><path d="M0 135L190 130 245 150 420 140 600 125"/><path d="M180 440L220 360 270 320 420 300 600 315"/></g>
+            <path d="M205 102L250 84 310 88 365 75 420 105 455 150 440 205 445 265 395 278 380 320 330 350 280 330 230 340 190 300 170 245 180 190 165 145Z" fill="#cbd0bd" fill-opacity=".72" stroke="#7b8068" stroke-width="5"/>
+            <text x="310" y="220" text-anchor="middle" fill="#35372f" font-family="Arial" font-size="24" letter-spacing="3">PLOT 26</text>
+            <text x="310" y="250" text-anchor="middle" fill="#5f6255" font-family="Arial" font-size="14">SHEET 45 · PLAN 43</text>
+          </svg>
+        </div>
+        <figcaption>02 / Cadastral context · Parcel 26, Sheet 45, Plan 43</figcaption>
+      </figure>
+    </div>
+    <div class="topography-block">
+      <div class="topography-copy">
+        <div class="eyebrow">Topography · DLS historic contour dataset</div>
+        <h3>15 metres of natural relief.</h3>
+        <p>The supplied DLS GIS export identifies contour features at 210 m, 215 m, 220 m and 225 m intersecting the parcel. This indicates an undulating hillside, supporting a terraced, landscape-led design approach.</p>
+        <p class="technical-note">Important: these values come from the historic “Contour Lines 1993” layer. They are preliminary reference levels, not a current construction survey. Exact gradients, drainage routes and building platforms require a new topographical survey.</p>
+      </div>
+      <div class="contour-visual">
+        <svg viewBox="0 0 720 510" role="img" aria-label="Diagrammatic interpretation of historic contour lines intersecting Plot 26">
+          <rect width="720" height="510" fill="#eeebe2"/>
+          <g fill="none" stroke="#b9b8aa" stroke-width="2">
+            <path d="M-20 100C100 10 220 70 320 20S560 0 740 80"/><path d="M-30 155C100 65 215 120 325 75S570 50 750 135"/>
+            <path d="M-20 225C100 140 200 185 300 145S565 125 745 205"/><path d="M-20 295C95 205 205 245 310 215S560 200 750 275"/>
+            <path d="M-20 365C90 285 190 325 290 290S565 270 745 350"/><path d="M-20 435C100 360 210 400 320 365S570 345 745 420"/>
+            <path d="M75 -10C150 90 125 170 205 235S280 380 220 520"/><path d="M180 -10C250 80 220 165 300 230S365 390 315 520"/>
+            <path d="M510 -10C430 90 470 165 405 245S380 390 440 520"/><path d="M630 -10C540 90 585 170 520 250S500 390 555 520"/>
+          </g>
+          <path d="M235 95L295 70 380 83 455 65 520 110 555 175 535 255 545 320 475 345 445 400 365 430 300 400 245 410 190 355 175 280 190 205 170 145Z" fill="#d5d6c7" fill-opacity=".75" stroke="#777c65" stroke-width="5"/>
+          <g font-family="Arial" font-size="18" fill="#626655">
+            <text x="240" y="260">210 m</text><text x="320" y="320">215 m</text><text x="430" y="245">220 m</text><text x="485" y="165">225 m</text>
+          </g>
+          <text x="360" y="475" text-anchor="middle" fill="#626655" font-family="Arial" font-size="12" letter-spacing="2">DIAGRAMMATIC REDRAW · NOT A SURVEY PLAN</text>
+        </svg>
+      </div>
+    </div>
+    <div class="contour-data">
+      <div class="contour-stat"><strong>13,713 m²</strong><span>Agreed working project area</span></div>
+      <div class="contour-stat"><strong>210–225 m</strong><span>Identified contour elevations</span></div>
+      <div class="contour-stat"><strong>15 m</strong><span>Preliminary vertical relief</span></div>
+      <div class="contour-stat"><strong>Κα10</strong><span>Residential-use designation in supplied GIS export · verify current planning status</span></div>
+    </div>
+    <div class="site-implications">
+      <h3>What the site means for the design</h3>
+      <div class="implication-grid">
+        <div><b>01 / Terraced placement</b><p>Test stepped building platforms that follow the landform and limit unnecessary cut and fill.</p></div>
+        <div><b>02 / Landscape retention</b><p>Work with existing rocky features and vegetation, strengthening them with native and drought-tolerant planting.</p></div>
+        <div><b>03 / Privacy and outlook</b><p>Position homes and shared spaces with care around neighbouring residences, sightlines and potential sea views.</p></div>
+        <div><b>04 / Water and ground</b><p>Confirm runoff, drainage, rock conditions and retaining requirements before fixing the final layout.</p></div>
+      </div>
+    </div>
+    <div class="site-source-notes">
+      <p><sup>1</sup> Tala Community, “General”: village setting, average altitude, distance from Paphos and Agios Neophytos. <a href="https://tala.org.cy/en/ksenagisi/genika/" target="_blank" rel="noopener">Source ↗</a></p>
+      <p><sup>2</sup> Department of Lands and Surveys (DLS), Comprehensive Parcel Information GIS export supplied for this project: Parcels_0, PlanningZones_12 and ContourLines1993_25 layers. Historical contour data; current verification required.</p>
+      <p><sup>3</sup> Plot area of 13,713 m² is the agreed academic working figure. The exported GIS polygon area is 13,605.77 m²; the difference should be reconciled against current official cadastral records.</p>
+    </div>
+  </div>
+  <div class="location-map">
+    <div><div class="eyebrow">Find your way</div><h2>Connected to Paphos.<br>Grounded in Tala.</h2><p>Explore the wider setting and village context. The map pin indicates the project reference location and should be treated as approximate until the cadastral boundary is confirmed.</p><a class="text-link" href="https://www.openstreetmap.org/?mlat=34.759196&mlon=32.414721#map=16/34.759196/32.414721" target="_blank" rel="noopener">Open map <span>↗</span></a></div>
+    <iframe title="Approximate ARTHÉA project location near Tala, Paphos" src="https://www.openstreetmap.org/export/embed.html?bbox=32.405%2C34.754%2C32.424%2C34.765&layer=mapnik&marker=34.759196%2C32.414721" loading="lazy"></iframe>
+  </div>
+</section>
 <section class="enquire-section" id="enquire">
   <div class="enquire-inner">
     <div class="enquire-intro">
