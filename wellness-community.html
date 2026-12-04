@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f0e8">
+<meta name="description" content="Explore the shared wellness and community spaces at ARTHÉA Wellness Residences in Tala, Paphos.">
+<title>Wellness & Community — ARTHÉA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f3f0e8;--limestone:#ded6c8;--sand:#b8a58d;--olive:#72775d;--deep:#292b25;--muted:#77766d;--line:rgba(41,43,37,.18);--serif:'Italiana',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--ivory);color:var(--deep);font-family:var(--sans);font-weight:300}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive)}
+header{height:82px;padding:0 5.2%;display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:10;top:0;left:0;width:100%;color:#fff;border-bottom:1px solid rgba(255,255,255,.25)}.brand{font:29px var(--serif);letter-spacing:.2em}.brand small{display:block;text-align:center;font:7px var(--sans);letter-spacing:.25em}.nav{display:flex;gap:26px;align-items:center;font-size:9px;letter-spacing:.15em;text-transform:uppercase}.nav a{transition:opacity .25s}.nav a:hover{opacity:.55}.nav .outline{border:1px solid rgba(255,255,255,.7);padding:11px 15px}
+.hero{height:68svh;min-height:540px;max-height:760px;position:relative;color:white;overflow:hidden;background:#5e5a4d}.hero img{filter:brightness(.69);object-position:center 48%}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,28,22,.75),rgba(26,28,22,.12) 76%),linear-gradient(0deg,rgba(20,22,18,.2),transparent 55%)}.hero-copy{position:absolute;z-index:2;left:7.5%;bottom:13%;max-width:560px}.hero-copy .eyebrow{color:#e6e1d5}.hero h1{font:clamp(54px,7vw,92px)/.93 var(--serif);font-weight:400;margin:17px 0 20px}.hero p{font-size:12px;line-height:1.8;max-width:380px;color:rgba(255,255,255,.88)}.scroll{position:absolute;z-index:3;bottom:28px;right:5.2%;font-size:8px;letter-spacing:.2em;text-transform:uppercase}
+.intro{padding:105px 8.5% 75px;display:grid;grid-template-columns:1fr .8fr;gap:9%;align-items:end}.intro h2{font:clamp(42px,5vw,68px)/1 var(--serif);font-weight:400;margin:15px 0 20px}.intro p{font-size:13px;line-height:1.9;color:var(--muted);max-width:500px;margin:0}
+.spaces{padding:25px 5.2% 125px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:76px 24px}.space{min-width:0}.space:nth-child(even){transform:translateY(72px)}.space-photo{height:clamp(280px,35vw,490px);overflow:hidden;background:#ddd5c8}.space-photo img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.space:hover .space-photo img{transform:scale(1.025)}.space-meta{display:grid;grid-template-columns:42px 1fr;gap:12px;padding:20px 4px 0}.space-number{font:20px var(--serif);color:var(--olive);padding-top:2px}.space h2{font:clamp(27px,3vw,39px)/1.05 var(--serif);font-weight:400;margin:0 0 8px}.area{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive)}.space p{font-size:12px;line-height:1.85;color:var(--muted);max-width:480px;margin:14px 0 0}.detail-list{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}.detail-list li{font-size:11px;line-height:1.6;padding:9px 0;border-bottom:1px solid var(--line);color:#66665d}.detail-list b{font-weight:500;color:var(--deep)}
+.hub-spec{background:#e8e3d8;padding:100px 8.5% 110px}.spec-head{display:grid;grid-template-columns:1fr .75fr;gap:8%;align-items:end;margin-bottom:42px}.spec-head h2{font:clamp(42px,5vw,66px)/1 var(--serif);font-weight:400;margin:15px 0 0}.spec-head p{font-size:12px;line-height:1.85;color:var(--muted);margin:0}.spec-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.spec{padding:22px 18px 24px 0;border-right:1px solid var(--line);margin-right:18px}.spec:last-child{border:0;margin:0}.spec strong{font:36px var(--serif);font-weight:400;display:block;margin-bottom:10px}.spec span{display:block;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--olive);line-height:1.5}.spec p{font-size:11px;line-height:1.7;color:var(--muted);margin:12px 0 0}
+.community-note{padding:115px 8.5%;display:grid;grid-template-columns:.85fr 1.15fr;gap:9%;align-items:center}.community-note h2{font:clamp(42px,5vw,68px)/1 var(--serif);font-weight:400;margin:16px 0 22px}.community-note p{font-size:13px;line-height:1.9;color:var(--muted);max-width:420px}.note-photo{height:470px;overflow:hidden}.note-photo img{object-position:center 55%}
+.access{background:#dcd4c6;padding:82px 8.5%;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.access h2{font:clamp(36px,4vw,54px)/1 var(--serif);font-weight:400;margin:14px 0 18px}.access p{font-size:12px;line-height:1.85;color:#66665d;max-width:520px}.access .eyebrow{color:#666b50}.access-points{display:grid;grid-template-columns:1fr 1fr;gap:16px}.access-points div{border-top:1px solid var(--line);padding-top:12px;font-size:10px;line-height:1.65;color:#5f6057}.access-points b{display:block;font-weight:500;color:var(--deep);margin-bottom:4px}
+.cta{min-height:440px;position:relative;color:white;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}.cta img{position:absolute;inset:0;filter:brightness(.48)}.cta:after{content:"";position:absolute;inset:0;background:rgba(20,23,18,.15)}.cta-content{position:relative;z-index:2;padding:70px 20px}.cta h2{font:clamp(48px,7vw,82px)/.98 var(--serif);font-weight:400;margin:15px 0 25px}.cta a{display:inline-block;border:1px solid rgba(255,255,255,.75);padding:14px 22px;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+footer{padding:34px 5.2%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--deep);color:var(--ivory);font-size:8px;letter-spacing:.14em;text-transform:uppercase}.footbrand{font:23px var(--serif);letter-spacing:.2em}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:850px){header{height:70px}.nav{gap:12px;font-size:8px}.nav a:not(.outline){display:none}.hero{height:66svh;min-height:500px}.hero-copy{left:7%;right:7%;bottom:12%}.intro,.spec-head,.community-note,.access{grid-template-columns:1fr;gap:25px}.intro{padding:75px 7% 48px}.spaces{padding:15px 4% 80px;grid-template-columns:1fr;gap:44px}.space:nth-child(even){transform:none}.space-photo{height:360px}.space-meta{grid-template-columns:32px 1fr}.hub-spec{padding:75px 7%}.spec-grid{grid-template-columns:repeat(2,1fr);gap:0}.spec{padding:18px 12px 20px 0;margin:0 12px 0 0;border-bottom:1px solid var(--line)}.spec:nth-child(2n){border-right:0;margin-right:0}.spec:last-child{grid-column:1/-1;border-bottom:0}.community-note{padding:80px 7%}.note-photo{height:360px}.access{padding:70px 7%}.access-points{grid-template-columns:1fr 1fr}.cta{min-height:380px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.space-photo img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">ARTHÉA<small>WELLNESS RESIDENCES</small></a>
+<nav class="nav">
+<a href="index.html#concept">The Concept</a>
+<a href="index.html#residences">Residences</a>
+<a href="wellness-community.html" aria-current="page">Wellness & Community</a>
+<a href="index.html#location">Location</a>
+<a class="outline" href="index.html#enquire">Enquire</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<img src="assets/community-cafe.webp" alt="Community lounge and café interior opening onto the Mediterranean garden">
+<div class="hero-copy">
+<div class="eyebrow">ARTHÉA / Shared spaces</div>
+<h1>Spaces for<br>wellbeing and belonging.</h1>
+<p>Thoughtfully considered places for movement, restoration, everyday encounters and a closer relationship with nature.</p>
+</div>
+<div class="scroll">Scroll to explore ↓</div>
+</section>
+
+<section class="intro">
+<div class="reveal"><div class="eyebrow">01 / Beyond the private home</div><h2>Community, by choice.</h2></div>
+<p class="reveal">At ARTHÉA, shared spaces are conceived as an extension of daily life — not as hotel amenities. Residents can move, meet, recover or simply enjoy the gardens, while retaining the privacy and independence of their own home.</p>
+</section>
+
+<section class="spaces">
+<article class="space reveal">
+<div class="space-photo"><img src="assets/community-wellness-hub.webp" alt="Reformer Pilates studio with warm timber, stone and garden views"></div>
+<div class="space-meta"><div class="space-number">01</div><div><h2>The Wellness Hub</h2><div class="area">200 m² · Enclosed area</div><p>A dedicated setting for strength, flexibility, mindful movement and recovery. The design combines natural finishes with contemporary wellness equipment and discreet building technology.</p><ul class="detail-list"><li><b>Gym</b> — 60 m²</li><li><b>Reformer & Yoga Studio</b> — 50 m²</li><li><b>Changing rooms, showers & WC</b> — 40 m²</li><li><b>Treatment rooms</b> — 20 m²</li><li><b>Entrance, store, plant & sauna</b> — 30 m²</li></ul></div></div>
+</article>
+
+<article class="space reveal">
+<div class="space-photo"><img src="assets/community-cafe.webp" alt="Community café and shared dining space with timber and natural stone"></div>
+<div class="space-meta"><div class="space-number">02</div><div><h2>Community Lounge & Café</h2><div class="area">115 m² · Enclosed area</div><p>A relaxed, light-filled social space for coffee, healthy dining, shared meals and small community gatherings. It is conceived as an everyday meeting place for residents, with a connection to the wider local community.</p><ul class="detail-list"><li><b>Everyday café</b> — coffee, light meals and refreshments</li><li><b>Shared dining</b> — communal table and smaller seating groups</li><li><b>Lounge</b> — informal meetings and quiet work</li><li><b>Community use</b> — talks, workshops and small events</li></ul></div></div>
+</article>
+
+<article class="space reveal">
+<div class="space-photo"><img src="assets/community-outdoor-wellness.webp" alt="Outdoor pool and recovery area framed by Mediterranean planting"></div>
+<div class="space-meta"><div class="space-number">03</div><div><h2>Outdoor Wellness</h2><div class="area">Shared outdoor facilities</div><p>Outdoor spaces support gentle activity and restoration through water, movement and shaded places to pause. Their final dimensions and arrangement are to be coordinated with the site layout and topography.</p><ul class="detail-list"><li><b>Swimming pool</b> — shared resident facility</li><li><b>Jacuzzi & cold plunge</b> — recovery and contrast bathing</li><li><b>Shaded terraces</b> — places to rest beside the water</li><li><b>Pickleball court</b> — approximately 160–200 m² of level playing area; paid external use is part of the concept</li></ul></div></div>
+</article>
+
+<article class="space reveal">
+<div class="space-photo"><img src="assets/community-garden.webp" alt="Mediterranean garden path with olive trees, native planting and stone seating"></div>
+<div class="space-meta"><div class="space-number">04</div><div><h2>Mediterranean Garden</h2><div class="area">Landscape-led shared spaces</div><p>An edible and sensory garden designed around local planting, shade and accessible routes. The landscape is intended to make everyday contact with nature part of community life.</p><ul class="detail-list"><li><b>Herb garden</b> — aromatic Mediterranean planting</li><li><b>Community orchard</b> — fruit and olive trees</li><li><b>Quiet gardens</b> — shaded seating and places for reflection</li><li><b>Walking loop</b> — step-free route, subject to detailed level design</li></ul></div></div>
+</article>
+</section>
+
+<section class="hub-spec">
+<div class="spec-head"><div class="reveal"><div class="eyebrow">02 / Wellness Hub programme</div><h2>Every space has<br>a purpose.</h2></div><p class="reveal">The enclosed Wellness Hub programme totals 200 m². The areas below retain the original project schedule; detailed room layouts, equipment clearances and building services remain subject to architectural and engineering coordination.</p></div>
+<div class="spec-grid">
+<div class="spec reveal"><strong>60 m²</strong><span>Gym</span><p>Strength, cardio, functional movement and personal training.</p></div>
+<div class="spec reveal"><strong>50 m²</strong><span>Reformer & Yoga</span><p>Reformer Pilates, mat work, yoga and guided classes.</p></div>
+<div class="spec reveal"><strong>40 m²</strong><span>Changing facilities</span><p>Changing rooms, showers and WC.</p></div>
+<div class="spec reveal"><strong>20 m²</strong><span>Treatment rooms</span><p>Dedicated wellness and treatment provision.</p></div>
+<div class="spec reveal"><strong>30 m²</strong><span>Support & sauna</span><p>Entrance, storage, plant and sauna provision.</p></div>
+</div>
+</section>
+
+<section class="community-note">
+<div class="reveal"><div class="eyebrow">03 / A connected community</div><h2>Privacy first.<br>Community by choice.</h2><p>The shared environment is designed to create opportunities for everyday encounters without making social interaction compulsory. Quiet gardens, active facilities and the café offer different levels of engagement throughout the day.</p></div>
+<div class="note-photo reveal"><img src="assets/community-garden.webp" alt="Quiet Mediterranean garden route within the community"></div>
+</section>
+
+<section class="access">
+<div class="reveal"><div class="eyebrow">04 / A welcoming approach</div><h2>Connected to place.<br>Open to community.</h2><p>The concept considers a relationship with the wider Tala and Paphos community through selected shared facilities and activities. Any external access, operating hours and commercial arrangements would be subject to management, planning and operational approvals.</p></div>
+<div class="access-points reveal">
+<div><b>Resident wellbeing</b>Spaces and activities that support daily routines.</div>
+<div><b>Local connection</b>Selected facilities conceived to welcome local participation.</div>
+<div><b>Shared activity</b>Movement, gardening, learning and social gatherings.</div>
+<div><b>Considered access</b>Privacy, security and resident comfort remain central.</div>
+</div>
+</section>
+
+<section class="cta">
+<img src="assets/community-outdoor-wellness.webp" alt="Quiet outdoor wellness setting">
+<div class="cta-content"><div class="eyebrow" style="color:#e6e1d5">ARTHÉA · Tala, Paphos</div><h2>Space to live well.<br>Room to belong.</h2><a href="index.html#enquire">Enquire about ARTHÉA</a></div>
+</section>
+</main>
+<footer><div class="footbrand">ARTHÉA</div><div>Wellness Residences · Tala · Paphos · Cyprus</div><a href="index.html">Back to the main site ↑</a></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
