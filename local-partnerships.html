@@ -23,14 +23,43 @@ footer{padding:30px 5.2%;display:flex;justify-content:space-between;gap:20px;fle
 .note{font-size:9px;line-height:1.7;color:var(--muted);margin-top:20px}
 @media(max-width:850px){header{height:72px}.nav{gap:12px;font-size:8px}.nav a:not(.outline){display:none}.hero{height:66vh;min-height:500px}.hero-copy{left:7%;right:7%;bottom:11%}.intro,.open-call,.contact{grid-template-columns:1fr;gap:28px;padding:75px 7%}.principles{padding:45px 7%;grid-template-columns:1fr;gap:12px}.directory{padding:80px 7%}.section-heading{display:block}.section-heading p{margin-top:18px}.cards{grid-template-columns:1fr}.partner{min-height:220px}.category{margin-bottom:55px}.offer-list{grid-template-columns:1fr 1fr}footer{padding:28px 7%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.partner{transition:none}}
+
+.visual-story{padding:0 8.5% 110px}
+.visual-grid{display:grid;grid-template-columns:1.05fr 1fr 1fr;grid-template-rows:245px 245px;gap:12px}
+.visual-tile{position:relative;overflow:hidden;background:#d8d0c2}
+.visual-tile img{transition:transform .7s;filter:saturate(.82)}
+.visual-tile:hover img{transform:scale(1.035)}
+.visual-tile:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(24,25,20,.62))}
+.visual-tile span{position:absolute;z-index:1;left:22px;bottom:19px;color:#fff;font:25px var(--serif);letter-spacing:.01em}
+.visual-tile:first-child{grid-row:span 2}
+.visual-caption{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:32px}
+.visual-caption h2{font:clamp(40px,5vw,62px)/1 var(--serif);font-weight:400;margin:14px 0 0}
+.visual-caption p{font-size:11px;line-height:1.8;color:var(--muted);max-width:350px;margin:0}
+@media(max-width:850px){.visual-story{padding:0 7% 75px}.visual-grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 170px 170px}.visual-tile:first-child{grid-row:span 1}.visual-caption{display:block}.visual-caption p{margin-top:16px}}
+@media(max-width:520px){.visual-grid{grid-template-columns:1fr;grid-template-rows:repeat(6,210px)}}
 </style>
 </head>
 <body>
 <header><a class="brand" href="index.html">ARTHÉA<small>WELLNESS RESIDENCES</small></a><nav class="nav"><a href="index.html#concept">The Concept</a><a href="wellness-bungalow.html">Residences</a><a href="interiors-amenities.html">Interiors</a><a href="wellness-community.html">Wellness</a><a href="index.html#location">Location</a><a href="#contact" class="outline">Partner with us</a></nav></header>
 <main>
-<section class="hero"><img src="assets/wide_landscape_promotional_webpage_cover_scene.png" alt="ARTHÉA Wellness Residences in a Mediterranean landscape"><div class="hero-copy"><div class="eyebrow">ARTHÉA / Local Partnership Programme</div><h1>Rooted in Cyprus.<br>Made to be shared.</h1><p>We are creating a place where local craft, thoughtful products and the character of Cyprus become part of everyday wellbeing. We invite independent makers, growers and businesses to be part of the ARTHÉA story.</p></div></section>
+<section class="hero"><img src="assets/wide_cinematic_website_homepage_hero_for_artéa.png" alt="ARTHÉA Wellness Residences in a Mediterranean landscape"><div class="hero-copy"><div class="eyebrow">ARTHÉA / Local Partnership Programme</div><h1>Rooted in Cyprus.<br>Made to be shared.</h1><p>We are creating a place where local craft, thoughtful products and the character of Cyprus become part of everyday wellbeing. We invite independent makers, growers and businesses to be part of the ARTHÉA story.</p></div></section>
 <section class="intro"><div><div class="eyebrow">01 / The idea</div><h2>A community shaped<br>by local hands.</h2></div><p>ARTHÉA is a wellness-led residential concept in Tala, Paphos. Our shared spaces are imagined as an extension of home: a welcoming café, wellness facilities, gardens and places to meet. The Local Partnership Programme is an invitation to bring the best of Cyprus into these spaces through carefully selected products, services and collaborations.</p></section>
 <section class="principles"><div class="principle"><strong>Local first</strong><p>We want to discover independent Cypriot producers, artisans, growers and small businesses.</p></div><div class="principle"><strong>Wellbeing-led</strong><p>We are interested in products and experiences that support a considered, healthy and meaningful way of living.</p></div><div class="principle"><strong>Made with care</strong><p>Craftsmanship, provenance, quality and a genuine connection to place matter more than scale.</p></div></section>
+
+<section class="visual-story">
+  <div class="visual-caption">
+    <div><div class="eyebrow">02 / The ARTHÉA atmosphere</div><h2>Local character.<br>Thoughtful living.</h2></div>
+    <p>A visual expression of how Cypriot craft, botanical care, local produce and the landscape can become part of the everyday ARTHÉA experience.</p>
+  </div>
+  <div class="visual-grid">
+    <a class="visual-tile" href="assets/photorealistic_luxury_spa_bathroom_interior_in_w.png" target="_blank" rel="noopener"><img src="assets/photorealistic_luxury_spa_bathroom_interior_in_w.png" alt="ARTHÉA botanical care and spa-inspired interior"><span>Botanical care</span></a>
+    <a class="visual-tile" href="assets/community-cafe.webp" target="_blank" rel="noopener"><img src="assets/community-cafe.webp" alt="ARTHÉA community café setting"><span>Local produce</span></a>
+    <a class="visual-tile" href="assets/luxurious_spa_like_bathroom_interior_in_warm_neu.png" target="_blank" rel="noopener"><img src="assets/luxurious_spa_like_bathroom_interior_in_warm_neu.png" alt="Wellness products and natural materials"><span>Everyday rituals</span></a>
+    <a class="visual-tile" href="assets/project_asset_08.png" target="_blank" rel="noopener"><img src="assets/project_asset_08.png" alt="ARTHÉA artisan-inspired material and product styling"><span>Made by hand</span></a>
+    <a class="visual-tile" href="assets/garden.webp" target="_blank" rel="noopener"><img src="assets/garden.webp" alt="Mediterranean garden at ARTHÉA"><span>Herbs & gardens</span></a>
+    <a class="visual-tile" href="assets/photorealistic_luxurious_minimalist_bedroom_int.png" target="_blank" rel="noopener"><img src="assets/photorealistic_luxurious_minimalist_bedroom_int.png" alt="ARTHÉA bedroom with considered local details"><span>Considered details</span></a>
+  </div>
+</section>
 <section class="directory"><div class="section-heading"><div><div class="eyebrow">02 / A first look at local makers</div><h2>Discover the people<br>behind the products.</h2></div><p>The businesses below are an initial research shortlist of potential collaborators. They are not presented as confirmed ARTHÉA partners; any collaboration would be subject to discussion and agreement.</p></div>
 <div class="category"><div class="category-head"><span>01</span><h3>Botanical care & fragrance</h3></div><div class="cards">
 <article class="partner"><div class="kind">Natural skincare · Kalavasos</div><h4>Gaia Olea</h4><p>A small, women-owned Cypriot business producing handmade botanical skincare, soaps, oils, salves and herbal products.</p><a href="https://www.gaiaolea.com/" target="_blank" rel="noopener">Explore the brand ↗</a></article>
