@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f0e8">
+<title>Kuula Embed Test — ARTHÉA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f3f0e8;--deep:#292b25;--olive:#72775d;--muted:#77766d;--line:rgba(41,43,37,.18);--serif:'Italiana',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--deep);font-family:var(--sans);font-weight:300}
+header{height:78px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font:27px var(--serif);letter-spacing:.2em}.brand small{display:block;text-align:center;font:7px var(--sans);letter-spacing:.25em}
+.back{font-size:9px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--deep);border-bottom:1px solid var(--olive);padding-bottom:7px}
+main{max-width:1180px;margin:0 auto;padding:72px 28px 90px}
+.eyebrow{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive)}
+h1{font:clamp(42px,6vw,72px)/1 var(--serif);font-weight:400;margin:16px 0}
+.lead{max-width:650px;font-size:13px;line-height:1.9;color:var(--muted);margin:0 0 34px}
+.viewer{position:relative;width:100%;aspect-ratio:16/9;min-height:320px;background:#ded6c8;box-shadow:0 18px 50px #292b2512;overflow:hidden}
+.viewer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.caption{margin-top:16px;font-size:9px;line-height:1.7;color:var(--muted)}
+.status{margin-top:38px;padding:22px 24px;border:1px solid var(--line);font-size:11px;line-height:1.8}
+.status strong{font-weight:500}
+footer{padding:25px 6%;background:var(--deep);color:var(--ivory);font-size:8px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:650px){header{height:68px;padding:0 5%}.brand{font-size:23px}main{padding:52px 18px 65px}.viewer{aspect-ratio:4/3;min-height:280px}.status{padding:17px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html" aria-label="ARTHÉA home">ARTHÉA<small>WELLNESS RESIDENCES</small></a>
+  <a class="back" href="index.html">← Back to website</a>
+</header>
+<main>
+  <div class="eyebrow">Technical preview / 01</div>
+  <h1>Kuula embed test</h1>
+  <p class="lead">This is a temporary technical test to confirm that a Kuula virtual tour can be displayed inside the ARTHÉA website, which is published through GitHub Pages. The panorama below is Kuula's sample tour, not an ARTHÉA residence.</p>
+  <div class="viewer">
+    <iframe
+      src="https://kuula.co/share/collection/7lPhR?fs=1&vr=0&zoom=1&sd=1&autorotate=0.67&thumbs=1&chromeless=0"
+      title="Kuula sample virtual tour"
+      allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+  </div>
+  <p class="caption">Sample content provided by Kuula for demonstration. This page does not alter the main ARTHÉA website or its existing residence pages.</p>
+  <div class="status"><strong>What this test checks:</strong> whether the Kuula player loads inside our own domain, scales responsively and supports fullscreen. Once confirmed, we can replace the sample tour URL with the link for our own ARTHÉA tour.</div>
+</main>
+<footer>ARTHÉA · Wellness Residences · Tala, Paphos</footer>
+</body>
+</html>
