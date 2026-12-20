@@ -12,24 +12,26 @@ main{max-width:1500px;margin:auto;padding:65px 5.2% 90px}.eyebrow{font-size:9px;
 <header><a class="brand" href="index.html">ARTHÉA</a><a class="back" href="virtual-tour.html">← 3D Tour</a></header>
 <main><div class="eyebrow">ARTHÉA · Wellness Bungalow · Type A</div><h1>Explore the home.</h1><p class="lead">Select a numbered point on the plan to open a closer interior view. This is a concept presentation: room imagery illustrates the intended atmosphere and material direction, while the plan remains subject to architectural development.</p>
 <div class="plan-wrap"><div class="plan">
-<img src="assets/bungalow-plan.webp" alt="ARTHÉA wellness bungalow concept floor plan">
+<img src="Велнес-бунгало Arthéa_ план и ландшафт.png" alt="ARTHÉA wellness bungalow concept floor plan">
 <button class="hotspot" style="left:71%;top:60%" data-room="living" aria-label="Living and dining">1</button>
 <button class="hotspot" style="left:83%;top:57%" data-room="kitchen" aria-label="Kitchen">2</button>
 <button class="hotspot" style="left:25%;top:32%" data-room="master" aria-label="Master suite">3</button>
 <button class="hotspot" style="left:24%;top:67%" data-room="bed2" aria-label="Bedroom two">4</button>
-<button class="hotspot" style="left:45%;top:69%" data-room="bath" aria-label="Bathroom">5</button>
-<button class="hotspot" style="left:72%;top:88%" data-room="courtyard" aria-label="Terrace and pool">6</button>
+<button class="hotspot" style="left:24%;top:86%" data-room="bed3" aria-label="Bedroom three">5</button>
+<button class="hotspot" style="left:45%;top:69%" data-room="bath" aria-label="Bathroom">6</button>
+<button class="hotspot" style="left:72%;top:88%" data-room="courtyard" aria-label="Terrace and pool">7</button>
 </div><div class="hint"><span>Choose a point to explore a space</span><span>Concept plan · Not for construction</span></div></div>
-<div class="legend"><button data-room="living">01 · Living & Dining</button><button data-room="kitchen">02 · Kitchen</button><button data-room="master">03 · Master Suite</button><button data-room="bed2">04 · Bedroom 2</button><button data-room="bath">05 · Bathroom</button><button data-room="courtyard">06 · Courtyard & Pool</button></div>
+<div class="legend"><button data-room="living">01 · Living & Dining</button><button data-room="kitchen">02 · Kitchen</button><button data-room="master">03 · Master Suite</button><button data-room="bed2">04 · Bedroom 2</button><button data-room="bed3">05 · Bedroom 3</button><button data-room="bath">06 · Bathroom</button><button data-room="courtyard">07 · Courtyard & Pool</button></div>
 <p class="note">The clickable points are indicative and will be repositioned against the final coordinated floor plan. Interior views are illustrative design references, not verified construction details.</p></main>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="roomTitle"><div class="dialog"><button class="close" id="close" aria-label="Close">×</button><img id="roomImage" src="" alt=""><div class="detail"><div class="eyebrow">ARTHÉA · Interior concept</div><h2 id="roomTitle"></h2><p id="roomText"></p><a class="open-tour" href="virtual-tour.html">Explore the 360° tour</a></div></div></div>
 <script>
 const rooms={
-living:{title:"Living & Dining",text:"A calm, open-plan social space with natural stone, warm oak, tactile upholstery and generous garden-facing glazing.",image:"assets/bungalow-living.webp"},
-kitchen:{title:"Kitchen",text:"A warm, functional kitchen concept with natural finishes and a direct relationship to the dining and living areas.",image:"assets/highly_realistic_warm_toned_modern_mediterranea.png"},
-master:{title:"Master Suite",text:"A private bedroom retreat with soft natural textures, warm timber and a quiet connection to the garden.",image:"assets/photorealistic_luxurious_minimalist_bedroom_int.png"},
-bed2:{title:"Bedroom 2",text:"A flexible secondary bedroom designed around comfort, natural light and understated Mediterranean materials.",image:"assets/photorealistic_luxury_bedroom_interior_with_a_wa.png"},
-bath:{title:"Bathroom",text:"A spa-inspired bathroom direction using stone surfaces, warm lighting and a restrained natural palette.",image:"assets/luxurious_spa_like_bathroom_interior_in_warm_neu.png"},
+living:{title:"Living & Dining",text:"A calm, open-plan social space with natural stone, warm oak, tactile upholstery and generous garden-facing glazing.",image:"Тёплая гостиная с видом на сад.png"},
+kitchen:{title:"Kitchen",text:"A warm, functional kitchen concept with natural finishes and a direct relationship to the dining and living areas.",image:"Тёплая средиземноморская кухня с видом на сад.png"},
+master:{title:"Master Suite",text:"A private bedroom retreat with soft natural textures, warm timber and a quiet connection to the garden.",image:"Средиземноморская спальня на закате.png"},
+bed2:{title:"Bedroom 2",text:"A flexible secondary bedroom designed around comfort, natural light and understated Mediterranean materials.",image:"Уютная спальня в природных тонах-1.png"},
+bed3:{title:"Bedroom 3",text:"A second secondary-bedroom concept with soft Mediterranean finishes, warm tones and a relaxed, intimate atmosphere.",image:"Уютная спальня в средиземноморском стиле-2.png"},
+bath:{title:"Bathroom",text:"A spa-inspired bathroom direction using stone surfaces, warm lighting and a restrained natural palette.",image:"Роскошная бежевая ванная с оливковыми ветвями.png"},
 courtyard:{title:"Courtyard & Pool",text:"The private outdoor heart of the bungalow: shaded terrace, Mediterranean planting and a calm pool setting.",image:"assets/bungalow-exterior.webp"}
 };
 const modal=document.getElementById('modal'),img=document.getElementById('roomImage'),title=document.getElementById('roomTitle'),desc=document.getElementById('roomText');
